@@ -1,0 +1,7 @@
+node_modules/
+*.o
+sri
+tests/
+test_*.sri
+stress.sri
+systematic
